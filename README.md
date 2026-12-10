@@ -1,2 +1,0 @@
-# papadaan-app
-CV papadaan
